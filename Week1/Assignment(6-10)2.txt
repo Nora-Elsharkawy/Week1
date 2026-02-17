@@ -1,0 +1,1 @@
+"No, there is no difference as long as the value is only one word without spaces"

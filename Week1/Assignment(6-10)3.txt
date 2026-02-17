@@ -1,0 +1,1 @@
+There is no difference, because both set the same class and hidden attribute; quotes around the class name don't affect behavior
